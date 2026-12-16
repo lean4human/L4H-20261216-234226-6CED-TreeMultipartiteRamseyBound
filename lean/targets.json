@@ -9,5 +9,36 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-234226-6CED-TreeMultipartiteRamseyBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "6b802e831aae60bed3b565618985e0d86ed93c0ec097d43579746a23a9f922d7",
+      "source": {
+        "revision": "5d2ef647eaf16ac7317b1b6cdfdf77e4f80f6d82",
+        "path": "README.md",
+        "sha256": "1f33ef064770658bda8cc51db6d43477a3ae0ae43369eaa62ed66175f1c26ab7",
+        "authors": [
+          "Paul Erdős",
+          "R. J. Faudree",
+          "C. C. Rousseau",
+          "R. H. Schelp"
+        ],
+        "locator": "Multipartite Graph–Tree Ramsey Numbers (1989), page 153, Questions section, final question at inequality (2) on the upper bound from the two smallest parts.",
+        "prior_credit": "Erdős, Faudree, Rousseau and Schelp asked the question in 1989. Eric Li gave a proof of the full bound in Theorem 1.1 of the second arXiv version of his paper.\n四位作者于 1989 年的论文中提出此问。Eric Li 在其论文 arXiv 第 2 版的定理 1.1 中证明了完整上界。"
+      },
+      "reading": {
+        "en": {
+          "statement": "For finite simple graphs $A$ and $B$, let $R(A,B)$ be the least integer $N$ such that every red–blue coloring of the edges of $K_N$ contains a red copy of $A$ or a blue copy of $B$. Copies are ordinary subgraphs and may have extra edges among their vertices.\n\nFor every fixed number of parts and every fixed tuple of part sizes as specified below, is there a threshold $n_0$ depending only on that tuple such that every tree $T$ on $n\\geq n_0$ vertices satisfies\n$$\nR(T,G)\\leq (k-1)\\bigl(R(T,K_{m_1,m_2})-1\\bigr)+m_1.\n$$",
+          "title": "A Ramsey bound for trees and complete multipartite graphs",
+          "value": "The bound uses the Ramsey number for the two smallest parts to control the Ramsey number for the entire multipartite graph. Formalization specifies which part sizes stay fixed and makes the same tree-order threshold apply to every tree of that order."
+        },
+        "zh": {
+          "statement": "对有限简单图 $A$ 和 $B$，记 $R(A,B)$ 为使下述性质成立的最小整数 $N$。完全图 $K_N$ 的边无论怎样染成红蓝两色，都含有 $A$ 的红色副本或 $B$ 的蓝色副本。副本按普通子图理解，允许所选顶点之间有额外的边。\n\n对下文给定的每个固定部数和每组固定部大小，是否存在仅依赖于这组大小的门槛 $n_0$，使每棵具有 $n\\geq n_0$ 个顶点的树 $T$ 都满足\n$$\nR(T,G)\\leq (k-1)\\bigl(R(T,K_{m_1,m_2})-1\\bigr)+m_1.\n$$",
+          "title": "树与完全多部图的拉姆齐数上界",
+          "value": "这个上界用最小两部的拉姆齐数控制整个完全多部图的拉姆齐数。形式化明确哪些部大小保持固定，以及同一个树阶门槛适用于相应阶数的每棵树。"
+        }
+      }
+    }
+  }
 }
